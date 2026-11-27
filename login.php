@@ -1,11 +1,7 @@
 <?php
 session_start();
 if (isset($_SESSION['usuario'])) {
-    if ($_SESSION['rol'] === 'ALUMNO') {
-        header("Location: REPORTES/alumnos.php");
-    } else {
-        header("Location: PROCESO/captura_calificaciones.php");
-    }
+    header("Location: index.php");
     exit();
 }
 ?>

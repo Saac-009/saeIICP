@@ -1,13 +1,12 @@
 <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #1f4287 !important;">
   <div class="container-fluid">
-    <a class="navbar-brand fw-bold" href="#">ESCUELA IICP</a>
+    <a class="navbar-brand fw-bold" href="../index.php">ESCUELA IICP</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav me-auto">
         
-        <!-- PROCESOS -->
         <?php if ($_SESSION['rol'] === 'ADMIN' || $_SESSION['rol'] === 'PROFESOR'): ?>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -23,7 +22,6 @@
         </li>
         <?php endif; ?>
 
-        <!-- CATÁLOGOS / CRUD -->
         <?php if ($_SESSION['rol'] === 'ADMIN' || $_SESSION['rol'] === 'PROFESOR'): ?>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -40,7 +38,6 @@
         </li>
         <?php endif; ?>
 
-        <!-- REPORTES / CONSULTAS -->
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             <?= ($_SESSION['rol'] === 'ALUMNO') ? 'Mis Calificaciones' : 'Reportes' ?>
@@ -57,7 +54,6 @@
 
       </ul>
 
-      <!-- ROL DE USUARIO Y BOTÓN SALIR -->
       <ul class="navbar-nav ms-auto align-items-center">
         <li class="nav-item me-3 text-light small">
           <i class="bi bi-person-circle me-1"></i> 
